@@ -1,0 +1,104 @@
+@charset "UTF-8";
+
+[class $=inner],
+#main h2,
+#review .sns-wrap {
+  width: 90%;
+}
+
+#header {
+  height: 60px;
+}
+#header .header-inner {
+  justify-content: center;
+}
+
+#header .menu-btn {
+  display: block;
+  position: absolute;
+  left: 20px;
+  padding: 10px;
+  border-color: #999;
+}
+
+#header .menu-btn .fa-bars {
+  display: block;
+}
+#header .menu-btn .fa-times {
+  display: none;
+}
+#header .menu-btn.love .fa-bars {
+  display: none;
+}
+#header .menu-btn.love .fa-times {
+  display: block;
+}
+
+#header .gnb {
+  display: none;
+  position: fixed;
+  top: 60px;
+  bottom: 0;
+  width: 100%;
+  height: 100vh;
+  flex-direction: column;
+  background-color: #ccc
+}
+
+#header .gnb a {
+  text-align: center;
+  padding: 20px;
+}
+
+#header .tnb {
+  display: none;
+}
+
+#visual {
+  height: 60vh;
+  background-position: 85% center;
+}
+#visual .text-box {
+  right: 0%;
+  bottom: 150px;
+}
+
+#first-title {
+  padding: 5vh 0;
+  font-size: 3.5vw;
+}
+
+#main [class ^= cont] {
+  padding: 7vh 0;
+}
+#main h2 {
+  margin-bottom: 0;
+}
+#main [class $= inner] {
+  flex-direction: column;
+  gap: 10vh;
+}
+
+#product article {
+  width: auto;
+}
+
+#quick_menu .cont-2-inner {
+  flex-wrap: wrap;
+  flex-direction: row;
+  gap: 0;
+}
+#quick_menu li {
+  width: 35%;
+}
+#quick_menu li:nth-child(-n+2) {
+  margin-bottom: 5vh;
+}
+
+#mid-title {
+  font-size: 3.5vw;
+}
+
+#review li {
+  width: auto;
+}

@@ -1,0 +1,21 @@
+@charset "UTF-8";
+@font-face {
+  font-family: Base;
+  src: url(fonts/Fredoka-Regular.ttf);
+}
+@font-face {
+  font-family: BaseB;
+  src: url(fonts/Fredoka-SemiBold.ttf);
+}
+@font-face {
+  font-family: Title;
+  src: url(fonts/PoiretOne-Regular.ttf);
+}
+@font-face {
+  font-family: Ko;
+  src: url(fonts/SUIT-400.ttf);
+}
+@font-face {
+  font-family: KoB;
+  src: url(fonts/SUIT-600.ttf);
+}
